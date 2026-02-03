@@ -7,7 +7,7 @@ export default function Home() {
         <h1>MERLIN</h1>
         <p>It's simply...magic</p>
 
-        <img src="/images/Banito1.jpg" alt="main_img" />
+        <img src="/images/Banito.jpg" alt="main_img" />
         <p className="sub-text">From "Banito" (2024).</p>
       </section>
 
